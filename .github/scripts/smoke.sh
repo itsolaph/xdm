@@ -19,16 +19,28 @@ adb wait-for-device
 adb shell settings put global window_animation_scale 0
 adb shell settings put global transition_animation_scale 0
 adb shell settings put global animator_duration_scale 0
-# let the freshly booted system settle, otherwise its own startup work causes ANRs
-sleep 45
+# Wait for boot animation to stop, PackageManager to respond, and Launcher/SystemUI focus
+# instead of sleeping a blind 45s; keep a short settle buffer to avoid startup ANRs.
+for _ in $(seq 1 30); do
+  if [ "$(adb shell getprop init.svc.bootanim 2>/dev/null | tr -d '\r')" = "stopped" ] && \
+     adb shell pm path android >/dev/null 2>&1 && \
+     adb shell dumpsys window 2>/dev/null | grep -qE "mCurrentFocus=Window\{.*(Launcher|launcher|SystemUI)"; then
+    break
+  fi
+  sleep 1
+done
+sleep 5
 adb logcat -c
 adb install -r -g "$APK" >/dev/null || { note "FAIL install"; exit 1; }
 
 launch() {
   adb shell am force-stop "$PKG"
   adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
-  for _ in $(seq 1 20); do alive && break; sleep 1; done
-  sleep 6
+  for _ in $(seq 1 20); do
+    alive && adb shell dumpsys window 2>/dev/null | grep -q "mCurrentFocus=.*$PKG" && break
+    sleep 1
+  done
+  sleep 2
 }
 
 launch
@@ -72,7 +84,7 @@ EOF
 # adb reads stdin, so feed it /dev/null or it swallows the rest of nav.txt
 while read -r x y label; do
   [ -z "${x:-}" ] && continue
-  adb shell input tap "$x" "$y" </dev/null; sleep 3
+  adb shell input tap "$x" "$y" </dev/null; sleep 1.5
   if alive </dev/null; then note "ok   tab $label"; else note "FAIL tab $label: app died"; fail=1; launch </dev/null; fi
   shot "tab-$label" </dev/null
 done < "$OUT/nav.txt"
@@ -84,8 +96,13 @@ shot dark
 adb shell cmd uimode night no
 
 launch
-adb shell input keyevent KEYCODE_HOME; sleep 2
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
+adb shell input keyevent KEYCODE_HOME; sleep 1
+adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
+for _ in $(seq 1 10); do
+  alive && adb shell dumpsys window 2>/dev/null | grep -q "mCurrentFocus=.*$PKG" && break
+  sleep 1
+done
+sleep 1
 if alive; then note "ok   resume from background"; else note "FAIL resume"; fail=1; fi
 
 # YouTube end-to-end (debug-only YoutubeTestActivity): resolves a Creative Commons video with the extractor, downloads the
@@ -101,7 +118,7 @@ yt_deadline=$(( $(date +%s) + 180 ))
 while [ "$(date +%s)" -lt "$yt_deadline" ]; do
   yt_line=$(adb logcat -d -s YTTEST:I 2>/dev/null | tr -d '\r' | sed -nE 's/^.*(YTTEST (PASS|FAIL|BLOCKED).*)$/\1/p' | tail -1)
   [ -n "$yt_line" ] && break
-  sleep 2
+  sleep 1
 done
 shot youtube
 adb logcat -d -s YTTEST:V 2>/dev/null | tr -d '\r' > "$OUT/youtube-log.txt" || true
@@ -119,7 +136,7 @@ vt_deadline=$(( $(date +%s) + 90 ))
 while [ "$(date +%s)" -lt "$vt_deadline" ]; do
   vt_line=$(adb logcat -d -s VAULTTEST:I 2>/dev/null | tr -d '\r' | sed -nE 's/^.*(VAULTTEST (PASS|FAIL).*)$/\1/p' | tail -1)
   [ -n "$vt_line" ] && break
-  sleep 2
+  sleep 1
 done
 case "$vt_line" in
   "VAULTTEST PASS"*) note "$vt_line" ;;
@@ -137,7 +154,7 @@ st_deadline=$(( $(date +%s) + 90 ))
 while [ "$(date +%s)" -lt "$st_deadline" ]; do
   st_line=$(adb logcat -d -s XDM:I 2>/dev/null | tr -d '\r' | sed -nE 's/^.*(SAVETEST (PASS|FAIL).*)$/\1/p' | tail -1)
   [ -n "$st_line" ] && break
-  sleep 2
+  sleep 1
 done
 case "$st_line" in
   "SAVETEST PASS"*) note "$st_line" ;;
