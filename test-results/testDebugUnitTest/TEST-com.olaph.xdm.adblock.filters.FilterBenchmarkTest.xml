@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.adblock.filters.FilterBenchmarkTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:10:43" hostname="ip-10-0-137-162" time="3.381">
+  <properties/>
+  <testcase name="loadAndMatchTenThousandUrls" classname="com.olaph.xdm.adblock.filters.FilterBenchmarkTest" time="3.381"/>
+  <system-out><![CDATA[[bench] build all lists: 952 ms; EngineStats(hostRules=312267, networkRules=17624, cosmeticRules=77955, skipped=3305, noTokenRules=78, highGeneric=469)
+[bench] retained heap ≈ 26.1 MB
+[bench] easylist: parse 59 ms, build 68 ms, ListCounts(network=7518, cosmetic=24318, hosts=48518, skipped=58)
+[bench] adguard-base: parse 88 ms, build 51 ms, ListCounts(network=10124, cosmetic=24141, hosts=11813, skipped=3247)
+[bench] adguard-dns: parse 153 ms, build 89 ms, ListCounts(network=0, cosmetic=0, hosts=180647, skipped=0)
+[bench] stevenblack: parse 51 ms, build 16 ms, ListCounts(network=0, cosmetic=0, hosts=72525, skipped=0)
+[bench] xdm-extra: parse 0 ms, build 0 ms, ListCounts(network=0, cosmetic=0, hosts=0, skipped=0)
+[bench] warm full build: 432 ms
+[bench] cache: 6,143,475 bytes, write 285 ms, load 135 ms
+[bench] cache: 6,143,475 bytes, write 285 ms, load 107 ms
+[bench] cache: 6,143,475 bytes, write 285 ms, load 104 ms
+[bench] match 10k URLs: 0.0073 ms/request (1608 blocked)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

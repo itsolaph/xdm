@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.engine.DownloadEngine503Test" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:14" hostname="ip-10-0-137-162" time="0.358">
+  <properties/>
+  <testcase name="permanent503StillExhaustsABoundedBudget" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.016"/>
+  <testcase name="pauseDuringFallbackNetworkWaitPersistsSparseProgressAndResumes" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.059"/>
+  <testcase name="oneTransient503RetriesWithoutCancellingItsSibling" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.006"/>
+  <testcase name="validationStartsAtCurrentInterruptEpochWithoutSpuriousReprobe" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.05"/>
+  <testcase name="networkChangeDuringReductionStillValidatesFileIdentity" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.008"/>
+  <testcase name="repeatedOverlap503FallsBackWithoutLosingSparseProgress" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.049"/>
+  <testcase name="aSingleRangeWithIdleWorkersKeepsItsOriginalRetryBudget" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.007"/>
+  <testcase name="unavailable503CounterResetsAfterUrlRenewal" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.008"/>
+  <testcase name="offsetZero200OnRangedRequestStopsDynamicSplitting" classname="com.olaph.xdm.engine.DownloadEngine503Test" time="0.155"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Dec 29, 2026 7:11:14 AM okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+WARNING: MockWebServer[58415] connection from /127.0.0.1 didn't make a request
+Dec 29, 2026 7:11:14 AM okhttp3.mockwebserver.MockWebServer$SocketHandler handle
+WARNING: MockWebServer[51959] connection from /127.0.0.1 didn't make a request
+]]></system-err>
+</testsuite>

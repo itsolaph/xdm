@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.data.MigrationTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:14" hostname="ip-10-0-137-162" time="0.134">
+  <properties/>
+  <testcase name="migratedV4SchemaEqualsFreshV4Schema" classname="com.olaph.xdm.data.MigrationTest" time="0.1"/>
+  <testcase name="migratedV5SchemaEqualsFreshV5Schema" classname="com.olaph.xdm.data.MigrationTest" time="0.004"/>
+  <testcase name="migration3To4AddsTheExtraColumnAndKeepsEverythingElse" classname="com.olaph.xdm.data.MigrationTest" time="0.002"/>
+  <testcase name="migrationKeepsExistingDownloadsAndSegments" classname="com.olaph.xdm.data.MigrationTest" time="0.004"/>
+  <testcase name="migration2To3KeepsDownloadsAndMakesThemPlainHttp" classname="com.olaph.xdm.data.MigrationTest" time="0.002"/>
+  <testcase name="fullChainFromV1EqualsFreshV6Schema" classname="com.olaph.xdm.data.MigrationTest" time="0.003"/>
+  <testcase name="migratedV6SchemaEqualsFreshV6Schema" classname="com.olaph.xdm.data.MigrationTest" time="0.003"/>
+  <testcase name="migration4To5MakesEveryExistingDownloadPublicAndUnwatched" classname="com.olaph.xdm.data.MigrationTest" time="0.001"/>
+  <testcase name="migratedSchemaEqualsFreshV2Schema" classname="com.olaph.xdm.data.MigrationTest" time="0.002"/>
+  <testcase name="exportedSchemasMatchTheDeclaredVersions" classname="com.olaph.xdm.data.MigrationTest" time="0.0"/>
+  <testcase name="migration5To6AddsAnEmptySourcePageAndKeepsEverythingElse" classname="com.olaph.xdm.data.MigrationTest" time="0.001"/>
+  <testcase name="migratedV3SchemaEqualsFreshV3Schema" classname="com.olaph.xdm.data.MigrationTest" time="0.002"/>
+  <testcase name="everyStartingVersionReachesTheCurrentSchema" classname="com.olaph.xdm.data.MigrationTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

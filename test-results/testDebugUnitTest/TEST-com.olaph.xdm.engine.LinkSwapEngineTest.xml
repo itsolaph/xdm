@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.engine.LinkSwapEngineTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:20" hostname="ip-10-0-137-162" time="0.609">
+  <properties/>
+  <testcase name="theSizeOfTheNewProbeDecidesWhetherItIsAccepted" classname="com.olaph.xdm.engine.LinkSwapEngineTest" time="0.006"/>
+  <testcase name="aDownloadThatDiedOn403ContinuesOnAnotherLinkWithoutFetchingFinishedRangesAgain" classname="com.olaph.xdm.engine.LinkSwapEngineTest" time="0.221"/>
+  <testcase name="aLinkWhoseEtagChangedStartsOverInsteadOfStitching" classname="com.olaph.xdm.engine.LinkSwapEngineTest" time="0.382"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

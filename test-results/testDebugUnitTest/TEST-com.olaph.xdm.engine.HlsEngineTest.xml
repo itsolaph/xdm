@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.engine.HlsEngineTest" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:18" hostname="ip-10-0-137-162" time="2.362">
+  <properties/>
+  <testcase name="masterPlaylistPicksBestVariantAndOutputIsTheConcatenatedTs" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.258"/>
+  <testcase name="inlinePlaylistDownloadsSegmentsWithoutFetchingThePlaylistUrl" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.047"/>
+  <testcase name="serverIgnoringRangeIsHandledBySlicingTheBody" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.046"/>
+  <testcase name="liveStreamsAreRejected" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.003"/>
+  <testcase name="byteRangePlaylistReportsExactTotalBytesImmediately" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.004"/>
+  <testcase name="pauseAndResumeContinuesWithTheSegmentsAlreadyOnDisk" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.635"/>
+  <testcase name="cookieAndRefererAreRequiredAndSentOnEveryRequest" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.048"/>
+  <testcase name="resumeWorksAfterTheProcessDiedLeavingATmpFile" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.09"/>
+  <testcase name="theSharedSpeedLimitAppliesToSegmentDownloads" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.009"/>
+  <testcase name="aNetworkChangeRestartsHangingSegmentsWithoutCostingAnAttempt" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.087"/>
+  <testcase name="byteRangeSegmentsOfOneFileAreFetchedWithRangeHeaders" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.045"/>
+  <testcase name="transientServerErrorOnASegmentIsRetried" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.047"/>
+  <testcase name="staleWorkDirOfADifferentPlaylistIsDiscarded" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.045"/>
+  <testcase name="unevenSegmentDurationsUseDurationWeightedSizeEstimate" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.058"/>
+  <testcase name="cancellationLeavesNoHalfWrittenFiles" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.306"/>
+  <testcase name="drmAndSampleAesAreRejected" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.004"/>
+  <testcase name="cookieIsNotSentToAnUnrelatedSegmentHost" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.005"/>
+  <testcase name="wrongKeyFailsInsteadOfWritingGarbage" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.088"/>
+  <testcase name="queryStringChangesDoNotInvalidateTheResumeState" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.047"/>
+  <testcase name="fmp4WithInitSegmentBecomesMp4" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.049"/>
+  <testcase name="aes128WithExplicitIvAndKeyRotation" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.136"/>
+  <testcase name="aes128WithIvFromMediaSequenceDecryptsToPlaintext" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.133"/>
+  <testcase name="permanentSegmentErrorFailsTheDownloadAndKeepsFinishedSegments" classname="com.olaph.xdm.engine.HlsEngineTest" time="0.171"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.engine.DownloadEngineTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:15" hostname="ip-10-0-137-162" time="1.657">
+  <properties/>
+  <testcase name="probeFallsBackToUrlName" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.019"/>
+  <testcase name="serverThatAlwaysIgnoresRangeStillCompletesBySkippingAhead" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.235"/>
+  <testcase name="rangeAnsweredWithWholeFileIsRetriedNotFatal" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.056"/>
+  <testcase name="pauseMidwayThenResumeKeepsHashAndSkipsDownloadedBytes" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.232"/>
+  <testcase name="downloadsWithEightSegmentsAndMatchingHash" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.04"/>
+  <testcase name="cancelStopsPromptlyEvenWhenServerStalls" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.523"/>
+  <testcase name="reportsProgressMonotonically" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.123"/>
+  <testcase name="probeDetectsRangeSupportWithoutAcceptRangesHeader" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.056"/>
+  <testcase name="serverWithoutRangeSupportUsesSingleConnection" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.036"/>
+  <testcase name="changedEtagRestartsFromZero" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.121"/>
+  <testcase name="retriesServerErrorsPerSegment" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.039"/>
+  <testcase name="givesUpAfterRepeatedServerErrors" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.026"/>
+  <testcase name="smallFileUsesOneSegment" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.018"/>
+  <testcase name="unknownSizeStreamsToEnd" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.046"/>
+  <testcase name="ignoredRangeBeyondSkipLimitFailsWithClearMessage" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.048"/>
+  <testcase name="probeReadsFilenameFromContentDisposition" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.022"/>
+  <testcase name="clientErrorFailsImmediatelyWithoutRetry" classname="com.olaph.xdm.engine.DownloadEngineTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

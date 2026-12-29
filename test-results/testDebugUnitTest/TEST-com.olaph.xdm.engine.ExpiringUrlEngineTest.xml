@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.engine.ExpiringUrlEngineTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:17" hostname="ip-10-0-137-162" time="0.595">
+  <properties/>
+  <testcase name="plannerCapsTheSegmentSizeAndKeepsTheRangesContiguous" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.003"/>
+  <testcase name="withoutARefreshHookA403StillFailsLikeBefore" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.004"/>
+  <testcase name="halfAChunkThatArrivedBeforeTheUrlExpiredIsNotFetchedAgain" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.176"/>
+  <testcase name="theFileIsFetchedInCappedChunksWithNoProbeRequest" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.01"/>
+  <testcase name="neverMoreConnectionsThanRequested" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.089"/>
+  <testcase name="parallelSegmentsAllSwitchToTheNewUrlWithOneRenewal" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.049"/>
+  <testcase name="gone410IsTreatedLikeForbidden" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.053"/>
+  <testcase name="aSecondRunContinuesWithTheSavedSegmentsAndRefetchesNothing" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.052"/>
+  <testcase name="renewalsThatKeepTheTransferGoingAreNotCountedAgainstTheLimit" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.052"/>
+  <testcase name="anUnknownLengthIsProbedLikeBefore" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.091"/>
+  <testcase name="aServerThatRefusesEveryUrlStopsAfterAFewRenewals" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.007"/>
+  <testcase name="anExpiredUrlIsReplacedAndTheBytesAlreadyWrittenAreKept" classname="com.olaph.xdm.engine.ExpiringUrlEngineTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

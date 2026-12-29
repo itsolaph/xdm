@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.adblock.FilterListRepositoryTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:10:42" hostname="ip-10-0-137-162" time="0.924">
+  <properties/>
+  <testcase name="changedPrivateRulesInvalidateTheCompiledCache" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.42"/>
+  <testcase name="corruptCacheIsRebuilt" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.007"/>
+  <testcase name="onlyEnabledListsAreDownloaded" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.034"/>
+  <testcase name="aFresherBundledSnapshotBeatsAnOlderDownload" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.037"/>
+  <testcase name="formatRoundTripIsSortedAndKeepsTheDate" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.003"/>
+  <testcase name="missingAssetsLeaveEverythingAllowed" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.003"/>
+  <testcase name="secondLoadUsesTheCompiledCache" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.006"/>
+  <testcase name="oneFailedListDoesNotStopTheOthers" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.048"/>
+  <testcase name="missingPrivateRulesAreSkippedQuietly" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.005"/>
+  <testcase name="loadsTheBundledSnapshots" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.003"/>
+  <testcase name="updateDownloadsPreprocessesStoresAndSwaps" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.103"/>
+  <testcase name="oversizedDownloadIsAborted" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.01"/>
+  <testcase name="headerlessFileStillParses" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.001"/>
+  <testcase name="corruptStoredFileFallsBackToTheBundledSnapshot" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.006"/>
+  <testcase name="serverErrorKeepsTheCurrentLists" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.013"/>
+  <testcase name="presentPrivateRulesAreAddedToTheList" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.006"/>
+  <testcase name="listDatesFromTheKnownHeaders" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.005"/>
+  <testcase name="assetsAsPackagedInTheApkAreFound" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.003"/>
+  <testcase name="updatedListsSurviveARestart" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.059"/>
+  <testcase name="wifiOnlyOnMeteredNetworkDoesNotTouchTheNetwork" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.005"/>
+  <testcase name="disabledListsAreNotLoaded" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.004"/>
+  <testcase name="tinyOrGarbageListsAreRejected" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.132"/>
+  <testcase name="filterListFormatRoundTripAndPlainText" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.002"/>
+  <testcase name="readersAcceptGzipAndPlainText" classname="com.olaph.xdm.adblock.FilterListRepositoryTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

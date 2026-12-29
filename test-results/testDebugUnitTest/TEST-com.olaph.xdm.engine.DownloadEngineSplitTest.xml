@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.engine.DownloadEngineSplitTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:15" hostname="ip-10-0-137-162" time="0.243">
+  <properties/>
+  <testcase name="noSplitWhenTheSizeIsUnknown" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.06"/>
+  <testcase name="singleConnectionNeverSplits" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.012"/>
+  <testcase name="serverThatIgnoresTheEndOfTheRangeStillGivesAnExactFile" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.018"/>
+  <testcase name="splittingKeepsWorkingWithCappedSegments" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.066"/>
+  <testcase name="noSplitWhenTheServerHasNoRanges" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.016"/>
+  <testcase name="neverMoreRequestsInFlightThanConnections" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.029"/>
+  <testcase name="slowSegmentIsSplitAndTheRestIsFetchedByTheFreeConnection" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.017"/>
+  <testcase name="pauseRightAfterASplitThenResumeGivesTheSameFile" classname="com.olaph.xdm.engine.DownloadEngineSplitTest" time="0.022"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.core.DownloadManagerYoutubeTest" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:11" hostname="ip-10-0-137-162" time="1.583">
+  <properties/>
+  <testcase name="theRowCarriesThePinnedPlanSoAResumeUsesTheSameStreams" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.192"/>
+  <testcase name="notEnoughFreeSpaceIsReportedBeforeAnythingIsFetched" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.014"/>
+  <testcase name="everyRequestIsAChunkWithinTheCapAndCarriesYoutubeHeaders" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.176"/>
+  <testcase name="anExpiredUrlMidDownloadIsReResolvedAndTheBytesAlreadyOnDiskAreKept" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.177"/>
+  <testcase name="aFailedMergeFailsTheItemInWordsAndARetryDoesNotFetchAgain" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.188"/>
+  <testcase name="aMergeThatFinishedBeforeARestartIsNotRedone" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.004"/>
+  <testcase name="withoutAResolverYoutubeItemsFailInsteadOfCrashing" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.004"/>
+  <testcase name="progressIsOneNumberAndPauseThenResumeReResolvesAndKeepsEverythingFetched" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.154"/>
+  <testcase name="twoVideosRunSideBySideInTheNormalQueue" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.055"/>
+  <testcase name="aServerThatKeepsRefusingEndsInAPlainMessage" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.015"/>
+  <testcase name="aQualityThatYoutubeNoLongerOffersFailsInWords" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.006"/>
+  <testcase name="aNetworkHiccupDuringTheLookupIsRetried" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.095"/>
+  <testcase name="videoAndAudioAreDownloadedMergedAndSavedAsOneItem" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.178"/>
+  <testcase name="aLiveBroadcastIsRefused" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.004"/>
+  <testcase name="ageRestrictedPrivateMembersOnlyGeoBlockAndBotCheckEachGetTheirOwnMessage" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.045"/>
+  <testcase name="aNetworkThatStaysDownEndsWithTheNetworkMessage" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.005"/>
+  <testcase name="audioOnlyIsRewrittenAsAnM4aWithoutAVideoStream" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.054"/>
+  <testcase name="aPlaylistEntryPicksItsStreamsWhenItStarts" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.015"/>
+  <testcase name="deletingAPausedYoutubeItemRemovesItsParts" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.017"/>
+  <testcase name="anythingTheLibraryThrowsBecomesTheUpdateMessageNotACrash" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.034"/>
+  <testcase name="anAudioOnlyFileIsStillSavedWhenTheRewriteFails" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.014"/>
+  <testcase name="theFastProgressiveStreamIsSavedAsIsWithoutMerging" classname="com.olaph.xdm.core.DownloadManagerYoutubeTest" time="0.135"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

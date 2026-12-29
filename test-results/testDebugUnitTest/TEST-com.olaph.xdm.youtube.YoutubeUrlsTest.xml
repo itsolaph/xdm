@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.youtube.YoutubeUrlsTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:23" hostname="ip-10-0-137-162" time="0.003">
+  <properties/>
+  <testcase name="extraQueryParametersAreIgnored" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.001"/>
+  <testcase name="hostChecks" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="shortsEmbedLiveAndOldPaths" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="watchLinksOnEveryYoutubeHost" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="browserPagesThatGetTheDownloadButton" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="nothingAtAll" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="otherSitesAreNotYoutube" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="otherYoutubePagesAreNotLinks" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="badVideoIdsAreRejected" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.001"/>
+  <testcase name="textAsSharedFromTheYoutubeApp" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="linksWithoutAScheme" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="theSpaRouteChangesWithoutAPageLoad" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="playlistIdKinds" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="aVideoInsideAPlaylistIsTheVideoWithTheListOnTheSide" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="playlistLinks" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="theAttributionRedirectIsUnwrapped" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.001"/>
+  <testcase name="shortLinks" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <testcase name="canonicalUrls" classname="com.olaph.xdm.youtube.YoutubeUrlsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

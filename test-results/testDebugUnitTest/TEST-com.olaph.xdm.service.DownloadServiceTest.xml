@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.service.DownloadServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:11:22" hostname="ip-10-0-137-162" time="0.001">
+  <properties/>
+  <testcase name="activeAndPausedNotificationsThrottleActiveTicksAndDeduplicatePausedCards" classname="com.olaph.xdm.service.DownloadServiceTest" time="0.001"/>
+  <testcase name="pruneClosedCancelsAndResetsTrackingForRemovedIds" classname="com.olaph.xdm.service.DownloadServiceTest" time="0.0"/>
+  <testcase name="summaryNotificationThrottlesSpeedUpdatesToOncePerSecondAndPostsStateChangesImmediately" classname="com.olaph.xdm.service.DownloadServiceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

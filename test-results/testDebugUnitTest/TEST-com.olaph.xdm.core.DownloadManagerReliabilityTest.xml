@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.core.DownloadManagerReliabilityTest" tests="30" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:10:55" hostname="ip-10-0-137-162" time="4.367">
+  <properties/>
+  <testcase name="aQueuedDownloadWaitsOutsideTheWindowAndRunsWhenItOpens" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.035"/>
+  <testcase name="notEnoughRoomForThePartialFileFailsBeforeAnythingIsFetched" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.022"/>
+  <testcase name="aFailedSaveKeepsTheDownloadedFileForARetry" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.034"/>
+  <testcase name="aFullCustomFolderVolumeFailsEarlyToo" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.014"/>
+  <testcase name="anExpiredLinkIsReplacedAndTheDownloadContinuesWithoutFetchingAgain" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.148"/>
+  <testcase name="changeUrlWorksOnAPausedDownloadAndRefusesAFinishedOne" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.126"/>
+  <testcase name="aReplacementWithAnotherEtagOffersARestartAndHonoursIt" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.187"/>
+  <testcase name="startNowIgnoresTheScheduleBeforeAndDuringTheRun" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="2.383"/>
+  <testcase name="withoutAWakeHookAnOpeningWindowJustStarts" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.02"/>
+  <testcase name="aSystemPausedDownloadCanAlsoBeResumedByHand" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.074"/>
+  <testcase name="pausingForTheSystemWithNothingToDoReportsZero" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.009"/>
+  <testcase name="aFinishedDownloadIsADuplicateOnlyWhileItsFileIsThere" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.028"/>
+  <testcase name="aFailureNobodyTakesOverIsAnnouncedAsBefore" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.131"/>
+  <testcase name="turningTheScheduleOffReleasesWhatWaited" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.021"/>
+  <testcase name="aRefreshedLinkOfTheSameFileIsTakenOverAndTheDownloadFinishes" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.146"/>
+  <testcase name="aReplacementOfAnotherSizeIsReportedAsADifferentFile" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.13"/>
+  <testcase name="onlyWhileChargingWaitsForTheCharger" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.02"/>
+  <testcase name="wifiOnlyStillBeatsStartNowDuringTheSchedule" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.021"/>
+  <testcase name="aNetworkSwitchUnsticksARunningDownload" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.026"/>
+  <testcase name="aNoteFromTheSaverShowsOnTheFinishedItem" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.02"/>
+  <testcase name="anOpeningWindowWithNothingRunningHoldsTheQueueUntilAServiceReleasesIt" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.021"/>
+  <testcase name="aFileThatChangedDuringTheSwitchIsDownloadedAgainFromZero" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.024"/>
+  <testcase name="aRefreshedLinkWhoseFileChangedNeedsTheUsersAnswerAndChangesNothing" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.132"/>
+  <testcase name="anUnknownTargetVolumeIsSkippedQuietly" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.022"/>
+  <testcase name="aBrokenInterceptorStillLeavesTheFailureNotice" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.133"/>
+  <testcase name="aCancelledDownloadIsNotADuplicateAndPrivateAddsAreNotChecked" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.022"/>
+  <testcase name="theSourcePageComesFromTheCaptureOrTheReferer" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.011"/>
+  <testcase name="theSystemTimeLimitPausesEverythingCleanlyAndOnlyThatComesBack" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.143"/>
+  <testcase name="anExpiredLinkFailureCanBeTakenOverSoNoFailureNoticeIsPosted" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.138"/>
+  <testcase name="aRunningDownloadGoesBackToTheQueueWhenTheWindowCloses" classname="com.olaph.xdm.core.DownloadManagerReliabilityTest" time="0.126"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

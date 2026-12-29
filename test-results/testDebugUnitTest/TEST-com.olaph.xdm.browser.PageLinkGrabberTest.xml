@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.olaph.xdm.browser.PageLinkGrabberTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-29T07:10:52" hostname="ip-10-0-137-162" time="0.005">
+  <properties/>
+  <testcase name="decodesJsStringAndFiltersBlockedAndNonHttpLinks" classname="com.olaph.xdm.browser.PageLinkGrabberTest" time="0.004"/>
+  <testcase name="handlesNullAndUnicodeEscapes" classname="com.olaph.xdm.browser.PageLinkGrabberTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
