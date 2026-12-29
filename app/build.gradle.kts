@@ -106,6 +106,16 @@ android {
         unitTests.isReturnDefaultValues = true
         unitTests.isIncludeAndroidResources = true
     }
+    lint {
+        ignoreTestSources = true
+        checkReleaseBuilds = false
+        checkDependencies = false
+        htmlReport = false
+        xmlReport = false
+        textReport = true
+        textOutput = file("build/reports/lint-results-debug.txt")
+        disable += setOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable")
+    }
     packaging {
         resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
     }

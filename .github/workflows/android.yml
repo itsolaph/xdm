@@ -3,7 +3,20 @@ name: Android CI
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "LICENSE"
+      - ".gitignore"
   pull_request:
+    types: [opened, synchronize, reopened]
+    paths-ignore:
+      - "**.md"
+      - "LICENSE"
+      - ".gitignore"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: write
@@ -22,10 +35,15 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
-      - name: Unit tests and debug APK
+      - name: Unit tests, lint, and debug APK
         run: |
           set -o pipefail
-          ./gradlew testDebugUnitTest assembleDebug -Dorg.gradle.workers.max=4 --stacktrace 2>&1 | tee gradle-ci.log
+          ./gradlew testDebugUnitTest assembleDebug lintDebug \
+            --parallel \
+            --configuration-cache \
+            --max-workers=4 \
+            -Dorg.gradle.jvmargs="-Xmx6g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8" \
+            --stacktrace 2>&1 | tee gradle-ci.log
 
       - name: Publish failure logs to ci-logs branch
         if: failure() && github.event_name == 'push'
@@ -33,6 +51,7 @@ jobs:
           mkdir -p /tmp/cilogs
           cp gradle-ci.log /tmp/cilogs/ 2>/dev/null || true
           cp -r app/build/test-results /tmp/cilogs/ 2>/dev/null || true
+          cp app/build/reports/lint-results-debug.* /tmp/cilogs/ 2>/dev/null || true
           cd /tmp/cilogs
           git init -q -b ci-logs
           git config user.name ci && git config user.email ci@users.noreply.github.com
@@ -45,47 +64,12 @@ jobs:
         with:
           name: test-reports
           path: app/build/reports/tests/
-
-  lint:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - uses: gradle/actions/setup-gradle@v4
-
-      - name: Lint
-        run: |
-          set -o pipefail
-          ./gradlew lintDebug -Dorg.gradle.workers.max=4 --stacktrace 2>&1 | tee gradle-lint.log
-
-      - name: Publish failure logs to ci-logs branch
-        if: failure() && github.event_name == 'push'
-        run: |
-          mkdir -p /tmp/cilogs
-          cp gradle-lint.log /tmp/cilogs/ 2>/dev/null || true
-          cp app/build/reports/lint-results-debug.* /tmp/cilogs/ 2>/dev/null || true
-          cd /tmp/cilogs
-          git init -q -b ci-logs
-          git config user.name ci && git config user.email ci@users.noreply.github.com
-          git add -A && git commit -q -m "CI lint logs for $GITHUB_SHA"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-logs
-
-  # One status tag for the whole run (tests, APK and lint), read by the release scripts.
-  status:
-    needs: [build, lint]
-    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+          retention-days: 3
 
       - name: Publish CI status ref
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
-          if [ "${{ needs.build.result }}" = success ] && [ "${{ needs.lint.result }}" = success ]; then st=success; else st=failure; fi
+          if [ "${{ job.status }}" = success ]; then st=success; else st=failure; fi
           git tag -f "ci-$st" "$GITHUB_SHA"
           git push -f origin "refs/tags/ci-$st"
 
